@@ -1,0 +1,224 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("travel.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+.header {
+
+    text-align: center;
+
+    color: white;
+
+    margin-bottom: 30px;
+
+}
+
+
+.header h1 {
+
+    font-size: 42px;
+
+    margin-bottom: 10px;
+    h1 {
+    display: block;
+    color: rgb(22, 21, 21);
+    text-align: center;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+}
+
+
+.header p {
+
+    font-size: 18px;
+
+}
+
+
+ 
+
+    .container {
+
+    background: rgb(136, 134, 169);
+    padding: 20px 30px;
+    border-radius: 20px;
+
+    width: 55%;
+    max-width: 700px;
+
+    margin: 10px auto;
+}
+
+
+
+label {
+
+    display: block;
+
+    margin-top: 15px;
+
+    margin-bottom: 7px;
+
+    font-weight: bold;
+
+}
+
+
+input,
+select {
+
+    width: 40%;
+
+    padding: 10px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+}
+
+
+button {
+
+    width: 70%;
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #667eea;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    
+    
+
+}
+
+
+button:hover {
+
+    background: #5568d8;
+
+}
+
+
+.loading {
+
+    display: none;
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 20px;
+
+    margin-top: 25px;
+
+}
+
+
+.output {
+
+    margin-top: 30px;
+
+}
+
+
+.result-card {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+
+.result-card h2 {
+
+    margin-top: 0;
+
+}
+
+
+.trip-info {
+
+    background: #f5f5f5;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+}
+
+
+.travel-plan {
+
+    margin-top: 20px;
+
+    background: #fafafa;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    overflow-x: auto;
+
+}
+
+
+.travel-plan pre {
+
+    white-space: pre-wrap;
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.6;
+
+}
+
+
+.error {
+
+    background: #ffdddd;
+
+    color: #b00000;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+}
